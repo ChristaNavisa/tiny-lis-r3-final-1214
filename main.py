@@ -1,4 +1,4 @@
-import glob,bisect
+import bisect,glob
 w=open((f:=glob.glob('/input/*')[0]).replace('in','out'),'w')
 for s in[*open(f)][2::2]:
  d=[]
